@@ -1,0 +1,30 @@
+<!-- Write a JavaScript program to demonstrate callback functions by passing a
+function as an argument to another function. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Callback Function Demonstration</h1>
+    <button id="myButton">Click Me!</button>
+
+    <script>
+        function greet(name) {
+            alert(`Hello, ${name}!`);
+        }
+
+        function processUserInput(callback) {
+            const name = prompt('Please enter your name:');
+            callback(name);
+        }
+
+        const button = document.getElementById('myButton');
+        button.addEventListener('click', () => {
+            processUserInput(greet);
+        });
+    </script>
+</body>
+</html>

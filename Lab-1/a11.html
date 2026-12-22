@@ -1,0 +1,29 @@
+<!-- Write a JavaScript program to demonstrate mouse click and keyboard events on
+an HTML element. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Mouse Click and Keyboard Events</h1>
+    <button id="myButton">Click Me!</button>
+    <input type="text" id="myInput" placeholder="Type something...">
+
+    <script>
+       
+        const button = document.getElementById('myButton');
+        button.addEventListener('click', () => {
+            alert('Button was clicked!');
+        });
+
+
+        const input = document.getElementById('myInput');
+        input.addEventListener('keydown', (event) => {
+            console.log(`Key pressed: ${event.key}`);
+        });
+    </script>
+</body>
+</html>
